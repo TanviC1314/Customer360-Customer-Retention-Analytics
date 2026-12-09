@@ -1,0 +1,11 @@
+decile,customers,mean_churn_prob,mean_active_mrr,total_mrr_at_risk,recommended_action
+1,705,53.0,88.99,32681.64,Personal outreach + discount offer
+2,704,30.8,80.75,16113.43,Personal outreach + discount offer
+3,704,19.8,68.36,8045.32,Targeted email with loyalty offer
+4,704,11.8,65.06,4121.33,Targeted email with loyalty offer
+5,705,6.0,59.16,1768.68,Automated retention touch
+6,704,3.0,48.76,743.54,Automated retention touch
+7,704,1.4,31.4,243.04,Monitor only
+8,704,35.4,7.56,33.89,Monitor only
+9,704,52.2,0.0,0.0,Monitor only
+10,705,52.1,0.0,0.0,Monitor only
