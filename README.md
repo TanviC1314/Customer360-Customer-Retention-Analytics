@@ -229,7 +229,7 @@ A real Power BI screenshot will be added when the `.pbix` is built from the guid
 | 6 | Customer lifetime value prediction | ✅ Done – `src/customer_ltv.py`, 9 tests, geometric-distribution LTV, mean $1,049 / median $272, dashboard CSV + report |
 | 7 | Retention campaign recommendation engine | ✅ Done – `src/retention_scoring.py`, 10 tests, score = churn_prob × MRR, decile priority with recommended actions, $63,751 total MRR at risk |
 | 8 | More advanced customer segmentation dashboard | pending |
-| 9 | Automated data refresh pipeline | pending |
+| 9 | Automated data refresh pipeline | ✅ Done – `src/refresh_pipeline.py`, 7 tests, 11-step orchestrator with --skip-db and --only filters, non-zero exit on failure |
 | 10 | Scheduled reporting and analytics | pending |
 
 ### Phase 2, item 1 — K-Means segmentation results (k=5, silhouette 0.34)
