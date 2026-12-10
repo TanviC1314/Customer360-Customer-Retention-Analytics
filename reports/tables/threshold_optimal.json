@@ -1,0 +1,13 @@
+{
+  "fbeta_threshold": 0.115,
+  "fbeta_value": 0.7564,
+  "fbeta_precision": 0.4303,
+  "fbeta_recall": 0.9332,
+  "cost_threshold": 0.115,
+  "cost_per_customer": 25.27,
+  "cost_precision": 0.4303,
+  "cost_recall": 0.9332,
+  "default_threshold": 0.5,
+  "default_fbeta": 0.5447,
+  "default_cost": 67.03
+}
