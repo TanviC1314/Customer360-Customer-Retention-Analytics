@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-10",
+  "n_total": 7043,
+  "n_churned": 1869,
+  "churn_rate_pct": 26.5,
+  "active_mrr": 316986.0,
+  "gini": 0.6887623033403083,
+  "ks": 0.5236094964995222,
+  "top1_lift": 2.91,
+  "top1_gain_pct": 29.1,
+  "mrr_at_risk": 63751.0,
+  "moderate_net_revenue": 164157,
+  "moderate_roi_pct": 299.5,
+  "n_critical": 1833,
+  "n_healthy": 1544,
+  "n_early_warning": 1204,
+  "top2_upgrade_mrr": 39612.0
+}
