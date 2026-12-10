@@ -1,0 +1,5 @@
+scenario,target_reduction_pct,reach_pct,conversion_rate,discount_pct,customers_reached,customers_retained,actual_churn_reduction_pct,new_churn_rate,gross_revenue_saved,intervention_cost,net_revenue_saved,roi_pct
+Conservative,10,0.2,0.3,5,373,111,5.9,23.85,81564.0,13704.0,67860.0,495.2
+Moderate,20,0.4,0.4,10,746,298,16.0,21.2,218974.0,54817.0,164157.0,299.5
+Aggressive,30,0.6,0.5,15,1119,559,30.0,18.55,410760.0,123338.0,287422.0,233.0
+Ambitious,40,0.8,0.55,20,1492,820,43.9,15.9,602546.0,219268.0,383278.0,174.8
