@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-12-10",
+  "model": "XGBClassifier",
+  "train_size": 5634,
+  "test_size": 1409,
+  "feature_baseline": {
+    "tenure_months": {
+      "type": "numeric",
+      "mean": 32.3711,
+      "std": 24.5595,
+      "min": 0.0,
+      "max": 72.0,
+      "p25": 9.0,
+      "p50": 29.0,
+      "p75": 55.0
+    },
+    "monthly_charges": {
+      "type": "numeric",
+      "mean": 64.7617,
+      "std": 30.09,
+      "min": 18.25,
+      "max": 118.75,
+      "p25": 35.5,
+      "p50": 70.35,
+      "p75": 89.85
+    },
+    "total_charges": {
+      "type": "numeric",
+      "mean": 2279.7343,
+      "std": 2266.7945,
+      "min": 0.0,
+      "max": 8684.8,
+      "p25": 398.55,
+      "p50": 1394.55,
+      "p75": 3786.6
+    },
+    "num_addon_services": {
+      "type": "numeric",
+      "mean": 2.0379,
+      "std": 1.8477,
+      "min": 0.0,
+      "max": 6.0,
+      "p25": 0.0,
+      "p50": 2.0,
+      "p75": 3.0
+    },
+    "contract": {
+      "type": "categorical",
+      "distribution": {
+        "Month-to-month": 0.5502,
+        "Two year": 0.2407,
+        "One year": 0.2091
+      }
+    },
+    "internet_service": {
+      "type": "categorical",
+      "distribution": {
+        "Fiber optic": 0.4396,
+        "DSL": 0.3437,
+        "No internet": 0.2167
+      }
+    },
+    "payment_method": {
+      "type": "categorical",
+      "distribution": {
+        "Electronic check": 0.3358,
+        "Mailed check": 0.2289,
+        "Bank transfer (automatic)": 0.2192,
+        "Credit card (automatic)": 0.2161
+      }
+    }
+  },
+  "prediction_baseline": {
+    "mean": 0.266,
+    "std": 0.2557,
+    "p5": 0.0081,
+    "p10": 0.0132,
+    "p25": 0.0349,
+    "p50": 0.1747,
+    "p75": 0.4554,
+    "p90": 0.6638,
+    "p95": 0.7714
+  },
+  "performance_baseline": {
+    "auc": 0.8444,
+    "gini": 0.6888,
+    "ks": 0.5236,
+    "precision_at_05": 0.6633,
+    "recall_at_05": 0.5214,
+    "threshold": 0.5
+  }
+}
