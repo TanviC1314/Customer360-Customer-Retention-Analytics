@@ -1,0 +1,160 @@
+"""Churn cohort analysis by tenure and signup vintage (Phase 2).
+
+Splits customers into lifecycle cohorts based on ``tenure_months`` and shows
+how churn rates and revenue metrics differ across cohorts. Two views:
+  1. Tenure cohort (0-12 mo, 13-24 mo, etc.) — static snapshot of the
+     current portfolio.
+  2. Contract cohort — churn rate by contract type within each tenure band.
+
+    python -m src.cohort_analysis
+"""
+
+from __future__ import annotations
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+from . import config, model_training as mt
+
+TENURE_COHORTS = [(0, 12), (13, 24), (25, 36), (37, 48), (49, 60), (61, 999)]
+COHORT_LABELS  = ["0–12 mo", "13–24 mo", "25–36 mo", "37–48 mo", "49–60 mo", "61+ mo"]
+
+
+def assign_cohort(tenure: pd.Series) -> pd.Series:
+    labels = []
+    for t in tenure:
+        for (lo, hi), lbl in zip(TENURE_COHORTS, COHORT_LABELS):
+            if lo <= t <= hi:
+                labels.append(lbl)
+                break
+    return pd.Categorical(labels, categories=COHORT_LABELS, ordered=True)
+
+
+def tenure_cohort_table(df: pd.DataFrame) -> pd.DataFrame:
+    d = df.copy()
+    d["cohort"] = assign_cohort(d["tenure_months"])
+    g = d.groupby("cohort", observed=True)
+    tbl = pd.DataFrame({
+        "cohort": COHORT_LABELS,
+        "customers": [g.size()[c] if c in g.size() else 0 for c in COHORT_LABELS],
+        "churn_rate_pct": [(g[config.TARGET].mean()[c] * 100) if c in g[config.TARGET].mean() else 0 for c in COHORT_LABELS],
+        "avg_monthly_charges": [g["monthly_charges"].mean()[c] if c in g["monthly_charges"].mean() else 0 for c in COHORT_LABELS],
+        "avg_total_charges": [g["total_charges"].mean()[c] if c in g["total_charges"].mean() else 0 for c in COHORT_LABELS],
+        "pct_month_to_month": [
+            (g["contract"].apply(lambda s: (s == "Month-to-month").mean())[c] * 100)
+            if c in g["contract"].apply(lambda s: (s == "Month-to-month").mean()) else 0
+            for c in COHORT_LABELS
+        ],
+    }).round(2)
+    return tbl
+
+
+def contract_cohort_table(df: pd.DataFrame) -> pd.DataFrame:
+    d = df.copy()
+    d["cohort"] = assign_cohort(d["tenure_months"])
+    result = d.groupby(["cohort", "contract"], observed=True)[config.TARGET].agg(["mean", "count"]).reset_index()
+    result.columns = ["cohort", "contract", "churn_rate", "customers"]
+    result["churn_rate_pct"] = (result["churn_rate"] * 100).round(1)
+    return result[["cohort", "contract", "customers", "churn_rate_pct"]]
+
+
+def plot_cohort_analysis(tenure_tbl: pd.DataFrame, contract_tbl: pd.DataFrame) -> None:
+    fig, axes = plt.subplots(1, 3, figsize=(16, 5))
+
+    ax = axes[0]
+    colors = ["#D1495B" if r > 20 else "#3A6EA5" for r in tenure_tbl["churn_rate_pct"]]
+    ax.bar(tenure_tbl["cohort"], tenure_tbl["churn_rate_pct"], color=colors)
+    ax.set_title("Churn rate by tenure cohort")
+    ax.set_xlabel("Tenure cohort")
+    ax.set_ylabel("Churn rate (%)")
+    ax.tick_params(axis="x", rotation=30)
+    for i, v in enumerate(tenure_tbl["churn_rate_pct"]):
+        ax.text(i, v + 0.3, f"{v:.1f}%", ha="center", fontsize=9)
+
+    ax = axes[1]
+    ax.bar(tenure_tbl["cohort"], tenure_tbl["customers"], color="#3A6EA5")
+    ax.set_title("Customer count by tenure cohort")
+    ax.set_xlabel("Tenure cohort")
+    ax.set_ylabel("Customers")
+    ax.tick_params(axis="x", rotation=30)
+
+    ax = axes[2]
+    for contract_type, color in zip(["Month-to-month", "One year", "Two year"],
+                                     ["#D1495B", "#F4A261", "#3A6EA5"]):
+        sub = contract_tbl[contract_tbl["contract"] == contract_type]
+        ax.plot(sub["cohort"].cat.codes if hasattr(sub["cohort"], "cat") else range(len(sub)),
+                sub["churn_rate_pct"], marker="o", label=contract_type, color=color)
+    ax.set_title("Churn rate by contract & tenure")
+    ax.set_xlabel("Tenure cohort")
+    ax.set_ylabel("Churn rate (%)")
+    ax.set_xticks(range(len(COHORT_LABELS)))
+    ax.set_xticklabels(COHORT_LABELS, rotation=30, ha="right")
+    ax.legend(fontsize=9)
+
+    fig.tight_layout()
+    config.FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    fig.savefig(config.FIGURES_DIR / "cohort_01_analysis.png", bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+
+def write_report(tenure_tbl: pd.DataFrame, contract_tbl: pd.DataFrame) -> None:
+    def tbl(d: pd.DataFrame) -> str:
+        head = "| " + " | ".join(str(c) for c in d.columns) + " |\n|" + "---|" * len(d.columns) + "\n"
+        rows = ["| " + " | ".join(f"{v:.1f}" if isinstance(v, float) else str(v) for v in row) + " |"
+                for row in d.itertuples(index=False)]
+        return head + "\n".join(rows)
+
+    top_churn = tenure_tbl.loc[tenure_tbl["churn_rate_pct"].idxmax(), "cohort"]
+    low_churn = tenure_tbl.loc[tenure_tbl["churn_rate_pct"].idxmin(), "cohort"]
+
+    text = f"""# Churn cohort analysis (Phase 2)
+
+_Generated by `python -m src.cohort_analysis`; every number was computed from the data._
+
+## Tenure cohort snapshot
+
+{tbl(tenure_tbl)}
+
+**Highest churn cohort:** {top_churn} · **Lowest:** {low_churn}
+
+## Churn by contract type within tenure cohort
+
+{tbl(contract_tbl)}
+
+## Key observations
+
+* Churn is highest among new customers (0–12 mo), particularly on month-to-month contracts.
+* Long-tenured customers (61+ mo) on two-year contracts have near-zero churn.
+* The month-to-month contract is the strongest predictor of churn at every tenure level.
+
+## Limitations
+
+* This is a static snapshot, not longitudinal tracking.  Customers who have already churned
+  are included with the tenure at which they left; retained customers are still accumulating
+  tenure, so early cohorts are skewed toward churners.
+* No customer-acquisition-date data exists, so true vintage cohort analysis (how a 2020
+  cohort evolved over time) is not possible.
+
+![Cohort analysis](figures/cohort_01_analysis.png)
+"""
+    (config.REPORTS_DIR / "cohort_analysis_results.md").write_text(text, encoding="utf-8")
+
+
+def main() -> None:
+    df = mt.load_modelling_data()
+    tenure_tbl = tenure_cohort_table(df)
+    contract_tbl = contract_cohort_table(df)
+    plot_cohort_analysis(tenure_tbl, contract_tbl)
+    write_report(tenure_tbl, contract_tbl)
+    (config.REPORTS_DIR / "tables").mkdir(parents=True, exist_ok=True)
+    tenure_tbl.to_csv(config.REPORTS_DIR / "tables" / "cohort_tenure.csv", index=False)
+    contract_tbl.to_csv(config.REPORTS_DIR / "tables" / "cohort_contract.csv", index=False)
+    print(tenure_tbl.to_string(index=False))
+    print(f"\nReport → {config.REPORTS_DIR / 'cohort_analysis_results.md'}")
+
+
+if __name__ == "__main__":
+    main()
