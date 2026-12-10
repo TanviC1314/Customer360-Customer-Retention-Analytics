@@ -1,0 +1,16 @@
+pair,customers,churn_rate_pct
+online_security + tech_support,1099,9.0
+online_security + device_protection,1111,10.2
+online_security + online_backup,1126,10.6
+online_backup + tech_support,1152,10.9
+device_protection + tech_support,1209,12.2
+online_security + streaming_movies,1074,13.7
+online_security + streaming_tv,1049,14.4
+tech_support + streaming_movies,1228,14.7
+tech_support + streaming_tv,1218,15.5
+online_backup + device_protection,1318,16.9
+online_backup + streaming_movies,1390,20.9
+online_backup + streaming_tv,1393,21.0
+device_protection + streaming_movies,1595,22.5
+device_protection + streaming_tv,1567,22.8
+streaming_tv + streaming_movies,1940,29.4

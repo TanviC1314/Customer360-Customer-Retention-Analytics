@@ -1,0 +1,13 @@
+service,has_service,customers,churn_rate_pct,churn_lift_pct
+online_security,True,2019,14.6,0.0
+online_security,False,5024,31.3,16.700000000000003
+online_backup,True,2429,21.5,0.0
+online_backup,False,4614,29.2,7.699999999999999
+device_protection,True,2422,22.5,0.0
+device_protection,False,4621,28.7,6.199999999999999
+tech_support,True,2044,15.2,0.0
+tech_support,False,4999,31.2,16.0
+streaming_tv,True,2707,30.1,5.800000000000001
+streaming_tv,False,4336,24.3,0.0
+streaming_movies,True,2732,29.9,5.5
+streaming_movies,False,4311,24.4,0.0
