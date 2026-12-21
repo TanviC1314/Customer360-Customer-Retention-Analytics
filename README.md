@@ -228,7 +228,7 @@ A real Power BI screenshot will be added when the `.pbix` is built from the guid
 | 5 | Individual customer churn-risk explanations | ✅ Done – `src/customer_explanations.py`, 8 tests, top risk factors + retention signals per customer, batch CSV export to `dashboard/dashboard_data/customer_explanations.csv` |
 | 6 | Customer lifetime value prediction | ✅ Done – `src/customer_ltv.py`, 9 tests, geometric-distribution LTV, mean $1,049 / median $272, dashboard CSV + report |
 | 7 | Retention campaign recommendation engine | ✅ Done – `src/retention_scoring.py`, 10 tests, score = churn_prob × MRR, decile priority with recommended actions, $63,751 total MRR at risk |
-| 8 | More advanced customer segmentation dashboard | pending |
+| 8 | More advanced customer segmentation dashboard | ✅ Done – `src/segmentation_dashboard.py`, 7 tests, self-contained HTML with Chart.js radar/bar/bubble/doughnut charts and sortable table |
 | 9 | Automated data refresh pipeline | ✅ Done – `src/refresh_pipeline.py`, 7 tests, 11-step orchestrator with --skip-db and --only filters, non-zero exit on failure |
 | 10 | Scheduled reporting and analytics | ✅ Done – `src/summary_report.py`, 8 tests, Markdown summary from dashboard CSVs (portfolio + risk bands + LTV + segments + SHAP + actions), dated archive copy |
 
