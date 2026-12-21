@@ -1,0 +1,5 @@
+payment_method,customers,churn_rate_pct,avg_monthly_charges,is_autopay
+Credit card (automatic),1522,15.2,66.5,True
+Bank transfer (automatic),1544,16.7,67.2,True
+Mailed check,1612,19.1,43.9,False
+Electronic check,2365,45.3,76.3,False
