@@ -1,0 +1,9 @@
+senior_citizen,partner,dependents,customers,churn_rate_pct
+Yes,No,No,561,49.2
+Yes,Yes,No,490,36.3
+No,No,No,2719,31.2
+Yes,No,Yes,8,25.0
+Yes,Yes,Yes,83,24.1
+No,No,Yes,353,21.2
+No,Yes,No,1163,20.8
+No,Yes,Yes,1666,13.7
