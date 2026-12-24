@@ -1,0 +1,5 @@
+churn_reason_segment,customers,avg_churn_prob,at_risk_mrr
+Switcher,1142,0.498,97246.0
+Dissatisfied,1141,0.178,108430.0
+Price-sensitive,2821,0.17,106104.0
+Undetermined,70,0.094,5206.0
