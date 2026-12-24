@@ -1,0 +1,6 @@
+stage,customers,churn_rate_pct,avg_monthly_charges,avg_tenure_months
+Stage 1: Phone only,0,,,
+Stage 2: Internet added,2343,22.7,34.5,23.8
+Stage 3: Security/backup,1201,23.1,61.8,29.4
+Stage 4: Streaming added,896,56.6,81.1,20.6
+Stage 5: Full bundle,2603,21.3,87.7,45.4
