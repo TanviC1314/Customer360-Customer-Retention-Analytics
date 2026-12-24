@@ -1,16 +1,16 @@
 # Customer360 - Customer Retention & Churn Analytics
 
 End-to-end churn analytics on the IBM Telco Customer Churn dataset: **Python + pandas, PostgreSQL + SQL, scikit-learn / XGBoost, and a Power BI-ready dashboard package**,
-with a business report, 100 automated tests and a reproducible pipeline.
+with a business report, **309 automated tests** and a reproducible pipeline.
 
-> **Version 1.0 - Core Analytics Release.** Phase 1 (core project) is complete and tested. Phase 2 features are listed in the [roadmap](#19-phase-2-roadmap-not-implemented-yet) and are **not** implemented yet.
+> **Phase 2 Complete.** Core Phase 1 (10 modules, 100 tests) plus 20 Phase 2 modules all shipped and passing. **309 tests total.** See the [full roadmap](#19-phase-2-roadmap) for details on each module.
 
 | | |
 |---|---|
 | **Headline** | 26.5% of 7,043 customers churned; month-to-month + fibre + first-year customers churn at **70.2%** and account for ~1/3 of all churn |
 | **Best model** | XGBoost, hold-out ROC-AUC **0.844** (logistic regression: 0.842 - models are statistically tied) |
 | **SQL** | 22 analysis queries (JOINs, CTEs, window functions, ROLLUP) + 12 data-validation checks on PostgreSQL 16 |
-| **Tests** | 100 pytest tests, all passing (SQL results cross-checked against pandas) |
+| **Tests** | 309 pytest tests, all passing (SQL results cross-checked against pandas) |
 | **Power BI** | Data model, DAX and build guide are included; **the `.pbix` file itself is not** (see [section 13](#13-power-bi-dashboard)) |
 
 ![Dashboard preview, page 1](docs/images/dashboard_preview_1_executive_overview.png)
@@ -231,6 +231,26 @@ A real Power BI screenshot will be added when the `.pbix` is built from the guid
 | 8 | More advanced customer segmentation dashboard | ✅ Done – `src/segmentation_dashboard.py`, 7 tests, self-contained HTML with Chart.js radar/bar/bubble/doughnut charts and sortable table |
 | 9 | Automated data refresh pipeline | ✅ Done – `src/refresh_pipeline.py`, 7 tests, 11-step orchestrator with --skip-db and --only filters, non-zero exit on failure |
 | 10 | Scheduled reporting and analytics | ✅ Done – `src/summary_report.py`, 8 tests, Markdown summary from dashboard CSVs (portfolio + risk bands + LTV + segments + SHAP + actions), dated archive copy |
+| 11 | Churn cohort analysis by tenure and contract | ✅ Done – `src/cohort_analysis.py`, 7 tests, new-customer 47.4% vs long-tenured 6.6% churn; contract cohort table |
+| 12 | Service bundle churn analysis | ✅ Done – `src/service_analysis.py`, 7 tests, single-add-on 45.8% churn vs full bundle 5.3%; pairwise add-on table |
+| 13 | Cost-sensitive threshold optimisation | ✅ Done – `src/threshold_optimization.py`, 7 tests, F2-optimal at 0.12 (recall 93.3%), cost-optimal $25/customer |
+| 14 | Customer health score (composite 0–100) | ✅ Done – `src/health_score.py`, 7 tests, Healthy/At-risk/Critical tiers; mean 53.8/100; r < −0.5 with churn |
+| 15 | Decile lift, cumulative gain, Gini, KS statistic | ✅ Done – `src/lift_analysis.py`, 7 tests, Gini=0.689, KS=0.524, top-decile lift 2.91× |
+| 16 | Contract upgrade targeting | ✅ Done – `src/contract_upgrade.py`, 6 tests, 2,220 M2M active customers; top-3 deciles $55K MRR at risk |
+| 17 | Revenue impact scenarios | ✅ Done – `src/revenue_impact.py`, 7 tests, 4 scenarios Conservative→Ambitious; Moderate $164K net/yr at 300% ROI |
+| 18 | Early warning system (new M2M customers) | ✅ Done – `src/early_warning.py`, 6 tests, 1,413 flagged customers; 85.2% flagged; avg churn prob 0.751 |
+| 19 | Executive KPI report | ✅ Done – `src/kpi_report.py`, 7 tests, sub-second assembly from pre-computed CSVs/JSONs |
+| 20 | Model drift monitoring baseline | ✅ Done – `src/model_monitoring.py`, 7 tests, PSI-based drift detection; AUC=0.844 baseline |
+| 21 | Interactive segmentation HTML dashboard | ✅ Done – `src/segmentation_dashboard.py`, 7 tests, Chart.js radar/bar/bubble/doughnut |
+| 22 | Payment method churn analysis | ✅ Done – `src/payment_analysis.py`, 7 tests, electronic check 45.3%; χ²=648, Cramér's V=0.303 |
+| 23 | Win-back scoring for churned customers | ✅ Done – `src/winback_scoring.py`, 6 tests, 1,869 churned; 5-signal score; 20% discount assumption |
+| 24 | Demographic churn breakdown (chi-square) | ✅ Done – `src/demographic_analysis.py`, 7 tests, senior/solo highest risk; gender not significant (V=0.008) |
+| 25 | Churn prediction REST API (Flask) | ✅ Done – `src/prediction_api.py`, 6 tests, POST /predict → probability + risk band + model name |
+| 26 | Price sensitivity & MRR elasticity | ✅ Done – `src/price_sensitivity.py`, 7 tests, +2.8pp per $10; r=0.193; premium 33.9% vs low 11.6% |
+| 27 | Customer journey stage analysis | ✅ Done – `src/journey_analysis.py`, 7 tests, 5 stages; streaming-only 56.6% churn; full bundle 21.3% |
+| 28 | Churn seasonality / lifecycle tenure analysis | ✅ Done – `src/churn_seasonality.py`, 7 tests, Q1–Q3 critical (>35%); <20% from month 24 |
+| 29 | Model calibration (reliability diagram + ECE) | ✅ Done – `src/model_calibration.py`, 7 tests, LR best calibrated (ECE=0.024); Platt scaling shown |
+| 30 | Competitor switching heuristic | ✅ Done – `src/competitor_switching.py`, 6 tests, 60.6% switchers; 27.9% price-sensitive; 11.3% dissatisfied |
 
 ### Phase 2, item 1 — K-Means segmentation results (k=5, silhouette 0.34)
 
