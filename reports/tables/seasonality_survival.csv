@@ -1,0 +1,40 @@
+contract,tenure_month,survival_pct
+Month-to-month,0,100.0
+Month-to-month,6,79.9
+Month-to-month,12,73.6
+Month-to-month,18,69.2
+Month-to-month,24,66.4
+Month-to-month,30,64.2
+Month-to-month,36,62.3
+Month-to-month,42,60.6
+Month-to-month,48,59.6
+Month-to-month,54,58.6
+Month-to-month,60,57.9
+Month-to-month,66,57.5
+Month-to-month,72,57.3
+One year,0,100.0
+One year,6,99.7
+One year,12,99.1
+One year,18,98.7
+One year,24,98.0
+One year,30,97.6
+One year,36,96.7
+One year,42,95.5
+One year,48,94.3
+One year,54,92.7
+One year,60,91.3
+One year,66,90.1
+One year,72,88.7
+Two year,0,100.0
+Two year,6,100.0
+Two year,12,100.0
+Two year,18,100.0
+Two year,24,100.0
+Two year,30,99.9
+Two year,36,99.9
+Two year,42,99.8
+Two year,48,99.6
+Two year,54,99.4
+Two year,60,99.0
+Two year,66,98.4
+Two year,72,97.2
