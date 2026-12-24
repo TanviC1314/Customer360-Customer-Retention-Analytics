@@ -1,0 +1,5 @@
+band,customers,avg_monthly_charges,churn_rate_pct,active_mrr
+Low (<$40),1837,22.9,11.6,36662.0
+Mid ($40–65),1302,53.0,23.1,53716.0
+High ($65–85),1708,75.8,35.7,83016.0
+Premium (>$85),2196,98.2,33.9,143592.0
