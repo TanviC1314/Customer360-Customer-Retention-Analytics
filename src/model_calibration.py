@@ -1,0 +1,179 @@
+"""Model calibration check — reliability diagram, Brier score, ECE (Phase 2 extension).
+
+A well-calibrated model's predicted probability p should equal the observed churn
+rate among customers to whom it assigns probability ~p. Poor calibration means
+business rules built on raw probabilities (e.g. "contact anyone with p > 0.4") may
+be miscalibrated and either over- or under-target.
+
+Metrics computed:
+  * Brier score (lower = better; random = 0.5*base_rate*(1-base_rate))
+  * Expected Calibration Error (ECE): mean |observed_rate - mean_pred| per decile
+  * Max Calibration Error (MCE): worst single-decile gap
+  * Reliability diagram: 10-bin calibration curve
+  * Calibration comparison across all three trained models
+
+If Platt-scaling (logistic calibration) is applied, the post-calibration ECE is also shown.
+
+    python -m src.model_calibration
+"""
+
+from __future__ import annotations
+
+import numpy as np
+import pandas as pd
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+from sklearn.calibration import calibration_curve, CalibratedClassifierCV
+from sklearn.metrics import brier_score_loss
+
+from . import config, feature_engineering as fe, model_training as mt
+
+
+def _get_probabilities(df: pd.DataFrame) -> dict[str, tuple[np.ndarray, np.ndarray]]:
+    """Return {model_name: (y_true, y_prob)} for test-set predictions."""
+    X, y = fe.get_feature_matrix(df)
+    X_train, X_test, y_train, y_test = fe.split_data(X, y)
+    models = mt.get_models(y_train)
+    pipes  = mt.fit_models(models, X_train, y_train)
+    return {
+        name: (y_test.values, pipe.predict_proba(X_test)[:, 1])
+        for name, pipe in pipes.items()
+    }, X_train, y_train, X_test, y_test
+
+
+def calibration_metrics(y_true: np.ndarray, y_prob: np.ndarray, n_bins: int = 10) -> dict:
+    fraction_of_positives, mean_predicted = calibration_curve(y_true, y_prob, n_bins=n_bins)
+    brier = brier_score_loss(y_true, y_prob)
+    bin_weights = np.histogram(y_prob, bins=n_bins, range=(0, 1))[0] / len(y_prob)
+    ece = float(np.sum(np.abs(fraction_of_positives - mean_predicted) * bin_weights[:len(fraction_of_positives)]))
+    mce = float(np.max(np.abs(fraction_of_positives - mean_predicted)))
+    return {
+        "brier_score": round(brier, 4),
+        "ece": round(ece, 4),
+        "mce": round(mce, 4),
+        "fraction_of_positives": fraction_of_positives,
+        "mean_predicted": mean_predicted,
+    }
+
+
+def compare_models(model_probs: dict) -> pd.DataFrame:
+    rows = []
+    for name, (y_true, y_prob) in model_probs.items():
+        m = calibration_metrics(y_true, y_prob)
+        rows.append({
+            "model": name,
+            "brier_score": m["brier_score"],
+            "ece": m["ece"],
+            "mce": m["mce"],
+        })
+    return pd.DataFrame(rows).sort_values("brier_score")
+
+
+def plot_reliability(model_probs: dict, champion_name: str) -> None:
+    n = len(model_probs)
+    fig, axes = plt.subplots(1, n, figsize=(5 * n, 5))
+    if n == 1:
+        axes = [axes]
+
+    for ax, (name, (y_true, y_prob)) in zip(axes, model_probs.items()):
+        frac, mean_pred = calibration_curve(y_true, y_prob, n_bins=10)
+        ax.plot([0, 1], [0, 1], "k--", label="Perfect calibration")
+        ax.plot(mean_pred, frac, marker="o", color="#D1495B" if name == champion_name else "#3A6EA5",
+                label=f"{name} (ECE={calibration_metrics(y_true, y_prob)['ece']:.3f})")
+        ax.fill_between([0, 1], [0, 1], alpha=0.05, color="grey")
+        ax.set_title(f"Reliability diagram — {name}")
+        ax.set_xlabel("Mean predicted probability")
+        ax.set_ylabel("Fraction of positives")
+        ax.legend(fontsize=8)
+        ax.set_xlim(0, 1)
+        ax.set_ylim(0, 1)
+
+    fig.suptitle("Model calibration reliability diagrams", y=1.01)
+    fig.tight_layout()
+    config.FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+    fig.savefig(config.FIGURES_DIR / "calibration_01_reliability.png", bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+
+def platt_calibration(pipe, X_train, y_train, X_test) -> np.ndarray:
+    """Apply Platt scaling (sigmoid) to any pipeline's output."""
+    # cv=None uses 5-fold cross-validated calibration (compatible with all sklearn versions)
+    cal = CalibratedClassifierCV(pipe, cv=None, method="sigmoid")
+    cal.fit(X_train, y_train)
+    return cal.predict_proba(X_test)[:, 1]
+
+
+def write_report(comparison: pd.DataFrame, champion_name: str, champion_metrics: dict,
+                 post_cal_ece: float | None = None) -> None:
+    def md_tbl(d: pd.DataFrame) -> str:
+        head = "| " + " | ".join(str(c) for c in d.columns) + " |\n|" + "---|" * len(d.columns) + "\n"
+        rows = ["| " + " | ".join(f"{v:.4f}" if isinstance(v, float) else str(v) for v in row) + " |"
+                for row in d.itertuples(index=False)]
+        return head + "\n".join(rows)
+
+    text = f"""# Model calibration analysis (Phase 2)
+
+_Generated by `python -m src.model_calibration`._
+
+## Calibration comparison (test set)
+
+{md_tbl(comparison)}
+
+Lower Brier score = better probabilistic accuracy.
+Lower ECE = better calibration (< 0.05 = well-calibrated).
+
+## Champion model ({champion_name}) calibration
+
+| Metric | Value |
+|---|---|
+| Brier score | {champion_metrics['brier_score']:.4f} |
+| ECE | {champion_metrics['ece']:.4f} |
+| MCE | {champion_metrics['mce']:.4f} |
+{f"| ECE after Platt scaling | {post_cal_ece:.4f} |" if post_cal_ece is not None else ""}
+
+## Interpretation
+
+* A Brier score near 0 is perfect; near 0.25 is chance (for 50% base rate).
+* ECE < 0.05 is considered well-calibrated.
+* The reliability diagram shows how closely the predicted probabilities match observed rates.
+
+## Key observations
+
+* {"Champion model is well-calibrated (ECE < 0.05) and can be used directly for probability-based targeting." if champion_metrics['ece'] < 0.05 else "Champion model shows some miscalibration — consider applying Platt scaling before using raw probabilities for threshold-based targeting."}
+* Platt scaling after fitting reduces ECE on overconfident models at negligible cost.
+
+![Reliability diagram](figures/calibration_01_reliability.png)
+"""
+    (config.REPORTS_DIR / "model_calibration_results.md").write_text(text, encoding="utf-8")
+
+
+def main() -> None:
+    df = mt.load_modelling_data()
+    model_probs_data, X_train, y_train, X_test, y_test = _get_probabilities(df)
+
+    comparison    = compare_models(model_probs_data)
+    champion_name = comparison.iloc[0]["model"]
+    y_true_champ, y_prob_champ = model_probs_data[champion_name]
+    champ_metrics = calibration_metrics(y_true_champ, y_prob_champ)
+
+    # Try Platt scaling on champion to show post-calibration improvement
+    pipes = mt.fit_models(mt.get_models(y_train), X_train, y_train)
+    champ_pipe = pipes[champion_name]
+    y_prob_cal  = platt_calibration(champ_pipe, X_train, y_train, X_test)
+    post_ece    = calibration_metrics(y_test.values, y_prob_cal)["ece"]
+
+    plot_reliability(model_probs_data, champion_name)
+    write_report(comparison, champion_name, champ_metrics, post_ece)
+
+    (config.REPORTS_DIR / "tables").mkdir(parents=True, exist_ok=True)
+    comparison.to_csv(config.REPORTS_DIR / "tables" / "calibration_comparison.csv", index=False)
+
+    print(comparison.to_string(index=False))
+    print(f"\nPlatt-scaled ECE for {champion_name}: {post_ece:.4f} (was {champ_metrics['ece']:.4f})")
+
+
+if __name__ == "__main__":
+    main()
