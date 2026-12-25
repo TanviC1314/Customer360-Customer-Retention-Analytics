@@ -1,0 +1,7 @@
+service,eligible_customers,avg_churn_reduction,max_churn_reduction,pct_positive_impact
+Tech Support,3440,0.0319,0.2093,57.6
+Online Security,3450,0.0317,0.1397,56.4
+Online Backup,3268,0.0102,0.0939,36.1
+Device Protection,3297,-0.0014,0.022,0.6
+Streaming Movies,3260,-0.0223,0.0097,0.0
+Streaming TV,3281,-0.0237,0.0001,0.0

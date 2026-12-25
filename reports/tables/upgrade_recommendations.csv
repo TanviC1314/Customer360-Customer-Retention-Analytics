@@ -1,0 +1,501 @@
+monthly_charges,contract,internet_service,churn_probability,recommended_service,churn_prob_reduction
+29.85,Month-to-month,DSL,0.7123472,tech_support,0.1218
+89.1,Month-to-month,Fiber optic,0.43882474,online_security,0.0976
+105.5,Month-to-month,Fiber optic,0.5185376,online_backup,0.0482
+90.05,Month-to-month,Fiber optic,0.49416018,online_security,0.0965
+95.5,Month-to-month,Fiber optic,0.7489343,tech_support,0.0776
+45.25,Month-to-month,DSL,0.62979037,tech_support,0.1614
+84.5,Month-to-month,Fiber optic,0.46163878,online_security,0.117
+90.25,Month-to-month,Fiber optic,0.46055996,online_security,0.1142
+100.5,Month-to-month,Fiber optic,0.5329353,online_security,0.1106
+75.3,Month-to-month,DSL,0.4157196,online_security,0.0685
+79.85,Month-to-month,Fiber optic,0.4227472,tech_support,0.0414
+99.3,Month-to-month,Fiber optic,0.8481473,tech_support,0.0446
+74.7,Month-to-month,Fiber optic,0.59727067,online_security,0.0781
+89.85,Month-to-month,Fiber optic,0.41048807,tech_support,0.039
+85.95,Month-to-month,Fiber optic,0.6637252,online_security,0.0999
+80.9,Month-to-month,Fiber optic,0.49754873,online_security,0.0739
+84.15,Month-to-month,Fiber optic,0.49052086,online_security,0.0915
+69.7,Month-to-month,Fiber optic,0.6578541,online_security,0.0885
+105.35,Month-to-month,Fiber optic,0.56986666,tech_support,0.0651
+45.3,Month-to-month,DSL,0.48187727,tech_support,0.1599
+30.4,Month-to-month,DSL,0.40509078,online_security,0.0533
+96.55,Month-to-month,Fiber optic,0.4639805,device_protection,0.0063
+80.05,Month-to-month,Fiber optic,0.40596408,online_security,0.0512
+78.3,Month-to-month,Fiber optic,0.47403282,online_security,0.0674
+25.25,Month-to-month,DSL,0.58576316,tech_support,0.1523
+80.0,Month-to-month,Fiber optic,0.6296479,online_security,0.0845
+73.15,Month-to-month,Fiber optic,0.53961307,online_security,0.0952
+75.35,Month-to-month,Fiber optic,0.43072432,tech_support,0.0297
+105.0,Month-to-month,Fiber optic,0.46537325,device_protection,0.009
+107.05,Month-to-month,Fiber optic,0.527924,online_security,0.0509
+55.0,Month-to-month,DSL,0.49094635,online_security,0.0704
+89.35,Month-to-month,Fiber optic,0.7662543,online_security,0.0817
+100.8,Month-to-month,Fiber optic,0.5940353,online_security,0.114
+90.4,Month-to-month,Fiber optic,0.5997,online_security,0.0826
+101.15,Month-to-month,Fiber optic,0.41391113,online_security,0.095
+69.35,Month-to-month,Fiber optic,0.62145114,online_security,0.084
+44.8,Month-to-month,DSL,0.6473918,tech_support,0.1571
+82.9,Month-to-month,Fiber optic,0.5860311,online_security,0.0699
+82.65,Month-to-month,Fiber optic,0.44578725,online_security,0.078
+72.1,Month-to-month,Fiber optic,0.8787983,tech_support,0.1186
+44.95,Month-to-month,DSL,0.42851272,tech_support,0.1042
+89.15,Month-to-month,Fiber optic,0.7575606,online_security,0.0835
+25.35,Month-to-month,DSL,0.5174867,tech_support,0.17
+44.0,Month-to-month,DSL,0.46204165,tech_support,0.1465
+95.6,Month-to-month,Fiber optic,0.5297659,tech_support,0.0853
+44.3,Month-to-month,DSL,0.60987157,tech_support,0.0831
+95.05,Month-to-month,Fiber optic,0.58651775,online_security,0.0986
+93.95,Month-to-month,Fiber optic,0.45289832,tech_support,0.0915
+74.95,Month-to-month,Fiber optic,0.4575054,online_security,0.0969
+69.85,Month-to-month,Fiber optic,0.5461069,online_security,0.0706
+85.95,Month-to-month,Fiber optic,0.60068333,online_security,0.1168
+112.95,Month-to-month,Fiber optic,0.41376302,online_backup,0.0468
+94.75,Month-to-month,Fiber optic,0.6913418,tech_support,0.0746
+104.15,Month-to-month,Fiber optic,0.7000874,online_security,0.0789
+75.1,Month-to-month,Fiber optic,0.87438124,tech_support,0.1263
+81.45,Month-to-month,Fiber optic,0.50185823,online_security,0.0842
+100.15,Month-to-month,Fiber optic,0.7628752,tech_support,0.0608
+59.0,Month-to-month,DSL,0.49814138,online_security,0.0897
+78.0,Month-to-month,Fiber optic,0.5124072,online_security,0.1012
+106.45,Month-to-month,Fiber optic,0.517038,tech_support,0.0803
+70.05,Month-to-month,Fiber optic,0.539813,online_security,0.089
+79.95,Month-to-month,Fiber optic,0.75412464,online_security,0.0937
+89.55,Month-to-month,Fiber optic,0.7414677,online_security,0.1036
+19.9,Month-to-month,No internet,0.40748316,tech_support,0.0948
+49.3,Month-to-month,DSL,0.51416004,online_security,0.0613
+110.85,Month-to-month,Fiber optic,0.4071165,online_security,0.0861
+70.5,Month-to-month,Fiber optic,0.53462327,online_security,0.0784
+45.6,Month-to-month,DSL,0.49381074,tech_support,0.1667
+78.55,Month-to-month,Fiber optic,0.6652197,online_security,0.098
+34.55,Month-to-month,DSL,0.40479848,tech_support,0.0793
+95.15,Month-to-month,Fiber optic,0.48534265,online_security,0.0519
+95.1,Month-to-month,Fiber optic,0.5583398,online_backup,0.0295
+20.05,Month-to-month,No internet,0.42319587,tech_support,0.1102
+74.75,Month-to-month,Fiber optic,0.58646125,online_security,0.0888
+107.95,Month-to-month,Fiber optic,0.65833455,online_security,0.1059
+103.75,One year,Fiber optic,0.40936854,online_backup,0.0616
+71.1,Month-to-month,Fiber optic,0.68443733,tech_support,0.207
+49.9,Month-to-month,DSL,0.49855086,online_security,0.0728
+20.65,Month-to-month,No internet,0.47150046,tech_support,0.115
+83.15,Month-to-month,Fiber optic,0.44373116,online_security,0.1249
+84.9,Month-to-month,Fiber optic,0.6002488,online_security,0.119
+85.65,Month-to-month,Fiber optic,0.42142692,online_security,0.0921
+80.85,Month-to-month,Fiber optic,0.6822267,online_security,0.0992
+80.45,Month-to-month,Fiber optic,0.59337336,tech_support,0.0607
+75.05,Month-to-month,Fiber optic,0.58248407,tech_support,0.0809
+90.35,Month-to-month,Fiber optic,0.46418622,tech_support,0.0536
+78.85,Month-to-month,Fiber optic,0.4034407,online_security,0.089
+74.25,Month-to-month,Fiber optic,0.41008133,online_security,0.0639
+20.0,Month-to-month,No internet,0.40230492,tech_support,0.0894
+84.6,Month-to-month,Fiber optic,0.44561818,online_security,0.0941
+103.1,One year,Fiber optic,0.41992742,online_security,0.0811
+34.8,Month-to-month,DSL,0.5216119,tech_support,0.0965
+20.05,Month-to-month,No internet,0.53566206,tech_support,0.1242
+84.35,Month-to-month,Fiber optic,0.7296321,online_security,0.0886
+81.1,Month-to-month,Fiber optic,0.42773584,online_security,0.0866
+56.4,Month-to-month,DSL,0.46852487,online_security,0.0852
+89.0,Month-to-month,Fiber optic,0.4449341,online_security,0.0869
+80.7,Month-to-month,Fiber optic,0.512155,online_security,0.1117
+75.4,Month-to-month,Fiber optic,0.5931788,online_security,0.0944
+83.25,Month-to-month,Fiber optic,0.827067,online_security,0.0968
+91.35,Month-to-month,Fiber optic,0.42942747,online_security,0.086
+75.6,Month-to-month,Fiber optic,0.41190907,online_security,0.0728
+95.1,Month-to-month,Fiber optic,0.68822426,online_security,0.0729
+86.1,Month-to-month,Fiber optic,0.47708258,online_security,0.1056
+75.25,Month-to-month,Fiber optic,0.48581588,online_security,0.0944
+69.55,Month-to-month,Fiber optic,0.5482389,online_security,0.0883
+95.9,Month-to-month,Fiber optic,0.6175919,online_security,0.0323
+49.5,Month-to-month,DSL,0.50210357,tech_support,0.1215
+40.05,Month-to-month,DSL,0.5216004,online_security,0.0542
+84.7,Month-to-month,Fiber optic,0.7141407,online_security,0.091
+49.15,Month-to-month,DSL,0.41881064,tech_support,0.081
+70.2,Month-to-month,Fiber optic,0.41232988,online_security,0.0729
+99.3,Month-to-month,Fiber optic,0.54098195,tech_support,0.0841
+69.55,Month-to-month,Fiber optic,0.6426299,online_security,0.0897
+98.85,Month-to-month,Fiber optic,0.6913529,online_security,0.1066
+74.75,Month-to-month,Fiber optic,0.52661186,online_security,0.0708
+80.55,Month-to-month,Fiber optic,0.8601841,tech_support,0.1211
+79.75,Month-to-month,Fiber optic,0.66025156,online_security,0.0846
+98.85,Month-to-month,Fiber optic,0.52756953,tech_support,0.0831
+75.2,Month-to-month,Fiber optic,0.510435,online_security,0.0805
+60.25,Month-to-month,DSL,0.6045284,online_security,0.1144
+95.1,Month-to-month,Fiber optic,0.5284995,tech_support,0.0674
+53.8,Month-to-month,DSL,0.45023286,online_backup,0.0369
+100.4,Month-to-month,Fiber optic,0.4994407,online_security,0.0982
+80.0,Month-to-month,Fiber optic,0.51447266,tech_support,0.0291
+94.3,Month-to-month,Fiber optic,0.42619964,online_security,0.0794
+85.7,Month-to-month,Fiber optic,0.5357071,online_security,0.1044
+70.15,Month-to-month,Fiber optic,0.6564255,online_security,0.0886
+69.55,Month-to-month,Fiber optic,0.6033916,online_security,0.0771
+90.45,Month-to-month,Fiber optic,0.53194577,online_security,0.1002
+50.3,Month-to-month,DSL,0.4611638,tech_support,0.0957
+80.15,Month-to-month,Fiber optic,0.5244855,online_backup,0.0213
+80.25,Month-to-month,Fiber optic,0.6811413,online_backup,0.0308
+62.8,Month-to-month,DSL,0.58019155,tech_support,0.2005
+75.6,Month-to-month,Fiber optic,0.5939194,online_security,0.1089
+25.15,Month-to-month,DSL,0.57503927,tech_support,0.1731
+75.2,Month-to-month,Fiber optic,0.5668594,online_security,0.0758
+70.7,Month-to-month,Fiber optic,0.49376646,online_security,0.0947
+85.8,Month-to-month,Fiber optic,0.4988244,online_security,0.1246
+82.85,Month-to-month,Fiber optic,0.6314161,online_security,0.0976
+99.8,Month-to-month,Fiber optic,0.40091234,online_security,0.1077
+98.55,Month-to-month,Fiber optic,0.58712316,online_security,0.0494
+50.05,Month-to-month,DSL,0.637651,tech_support,0.1612
+94.5,Month-to-month,Fiber optic,0.43913037,online_security,0.088
+108.3,One year,Fiber optic,0.5722,online_backup,0.0648
+74.6,Month-to-month,Fiber optic,0.6430735,tech_support,0.1746
+96.85,Month-to-month,Fiber optic,0.7010623,tech_support,0.0703
+71.1,Month-to-month,Fiber optic,0.45744094,online_security,0.073
+84.8,Month-to-month,Fiber optic,0.6973624,online_security,0.0976
+92.6,Month-to-month,Fiber optic,0.5199279,online_security,0.0751
+95.4,Month-to-month,Fiber optic,0.6042311,online_security,0.0742
+80.8,Month-to-month,Fiber optic,0.78432614,online_security,0.0922
+69.35,Month-to-month,Fiber optic,0.487202,online_security,0.0958
+111.4,Month-to-month,Fiber optic,0.7506543,online_security,0.0589
+70.35,Month-to-month,Fiber optic,0.6568764,online_security,0.0886
+90.05,Month-to-month,Fiber optic,0.5721593,online_security,0.1186
+102.6,Month-to-month,Fiber optic,0.6044701,online_security,0.1053
+43.8,Month-to-month,DSL,0.5055945,tech_support,0.1456
+76.85,Month-to-month,Fiber optic,0.65912205,online_security,0.0975
+74.6,Month-to-month,Fiber optic,0.589303,online_security,0.0752
+80.15,Month-to-month,Fiber optic,0.6667608,online_backup,0.0314
+73.85,Month-to-month,Fiber optic,0.56951994,online_security,0.0935
+82.75,Month-to-month,Fiber optic,0.73475754,online_security,0.0843
+107.95,Month-to-month,Fiber optic,0.650253,online_security,0.0569
+83.8,Month-to-month,Fiber optic,0.729223,online_security,0.0938
+94.9,Month-to-month,Fiber optic,0.7747635,online_security,0.088
+94.2,Month-to-month,Fiber optic,0.709494,tech_support,0.0672
+45.4,Month-to-month,DSL,0.5990218,tech_support,0.0868
+48.75,Month-to-month,DSL,0.45438492,tech_support,0.1496
+91.15,Month-to-month,Fiber optic,0.62133133,tech_support,0.0627
+105.2,One year,Fiber optic,0.41049904,online_backup,0.0597
+43.85,Month-to-month,DSL,0.5177335,tech_support,0.163
+75.5,Month-to-month,DSL,0.5176244,online_security,0.1048
+74.85,Month-to-month,Fiber optic,0.68675387,online_security,0.0924
+47.95,Month-to-month,DSL,0.49578154,tech_support,0.1352
+45.0,Month-to-month,DSL,0.6654138,tech_support,0.149
+44.05,Month-to-month,DSL,0.5177335,tech_support,0.163
+45.55,Month-to-month,DSL,0.57092947,tech_support,0.178
+50.95,Month-to-month,DSL,0.5149542,tech_support,0.1141
+92.0,Month-to-month,Fiber optic,0.74502945,online_security,0.0813
+30.5,Month-to-month,DSL,0.4457886,tech_support,0.0772
+85.35,Month-to-month,Fiber optic,0.4369839,online_security,0.0886
+81.05,Month-to-month,Fiber optic,0.81690794,tech_support,0.1645
+21.05,Month-to-month,No internet,0.4005971,tech_support,0.1123
+49.8,Month-to-month,DSL,0.56336945,tech_support,0.1697
+95.4,Month-to-month,Fiber optic,0.4020566,tech_support,0.0885
+70.7,Month-to-month,Fiber optic,0.40744373,online_security,0.0719
+90.7,Month-to-month,Fiber optic,0.5388216,online_security,0.1256
+95.25,Month-to-month,Fiber optic,0.72500336,online_security,0.0687
+83.55,Month-to-month,Fiber optic,0.53957874,online_security,0.0958
+86.25,Month-to-month,Fiber optic,0.53128606,online_security,0.0941
+74.3,Month-to-month,Fiber optic,0.7902701,tech_support,0.168
+70.6,Month-to-month,Fiber optic,0.79458857,tech_support,0.1806
+69.65,Month-to-month,Fiber optic,0.48639446,online_security,0.0779
+24.7,Month-to-month,DSL,0.4258258,tech_support,0.1444
+77.4,Month-to-month,DSL,0.45549178,tech_support,0.0766
+103.85,Month-to-month,Fiber optic,0.48049828,online_security,0.0867
+85.35,Month-to-month,Fiber optic,0.44494715,online_security,0.1186
+101.05,Month-to-month,Fiber optic,0.6069098,online_security,0.1293
+106.05,Month-to-month,Fiber optic,0.49092016,tech_support,0.0385
+94.05,Month-to-month,Fiber optic,0.7220578,tech_support,0.071
+90.75,Month-to-month,Fiber optic,0.5270941,tech_support,0.0644
+80.55,Month-to-month,Fiber optic,0.40757266,online_security,0.084
+70.2,Month-to-month,Fiber optic,0.544132,online_security,0.0759
+93.35,Month-to-month,Fiber optic,0.4260689,online_security,0.0955
+80.15,Month-to-month,Fiber optic,0.50597954,online_security,0.0868
+80.45,Month-to-month,Fiber optic,0.5168913,online_security,0.1189
+44.45,Month-to-month,DSL,0.43668342,tech_support,0.1554
+20.15,Month-to-month,No internet,0.44824558,tech_support,0.1075
+91.0,Month-to-month,Fiber optic,0.63148504,online_security,0.1187
+66.85,Month-to-month,DSL,0.4089242,online_security,0.0718
+84.1,Month-to-month,Fiber optic,0.6214002,online_security,0.1056
+50.1,Month-to-month,DSL,0.67306715,tech_support,0.1513
+43.95,Month-to-month,DSL,0.4250748,tech_support,0.1365
+86.05,Month-to-month,Fiber optic,0.5415058,online_security,0.1167
+89.95,Month-to-month,Fiber optic,0.4563776,online_security,0.0899
+101.15,Month-to-month,Fiber optic,0.48959655,online_security,0.0822
+70.5,Month-to-month,Fiber optic,0.50096637,online_security,0.0942
+71.45,Month-to-month,Fiber optic,0.5889037,tech_support,0.0708
+95.85,Month-to-month,Fiber optic,0.769567,online_security,0.0708
+100.8,Month-to-month,Fiber optic,0.45140627,online_security,0.1207
+91.55,Month-to-month,Fiber optic,0.41601798,online_security,0.0839
+49.85,Month-to-month,DSL,0.6399894,tech_support,0.1662
+104.15,Month-to-month,Fiber optic,0.45084336,online_security,0.079
+48.2,Month-to-month,DSL,0.40144518,tech_support,0.0222
+100.15,Month-to-month,Fiber optic,0.84718096,online_security,0.0229
+85.3,Month-to-month,Fiber optic,0.6690851,online_security,0.0954
+45.2,Month-to-month,DSL,0.6967812,tech_support,0.1477
+90.25,Month-to-month,Fiber optic,0.719603,online_security,0.0781
+69.85,Month-to-month,Fiber optic,0.6540108,online_security,0.0888
+104.3,One year,Fiber optic,0.40010828,online_backup,0.0604
+90.6,Month-to-month,Fiber optic,0.5289776,online_security,0.0952
+85.05,Month-to-month,Fiber optic,0.5570836,online_security,0.0897
+46.1,Month-to-month,DSL,0.43076867,tech_support,0.0824
+84.0,Month-to-month,Fiber optic,0.82072747,online_security,0.0794
+80.35,Month-to-month,Fiber optic,0.69240695,online_security,0.1096
+44.75,Month-to-month,DSL,0.6473918,tech_support,0.1571
+82.65,Month-to-month,Fiber optic,0.6320291,online_security,0.117
+105.3,Month-to-month,Fiber optic,0.7049475,online_security,0.0776
+55.45,Month-to-month,DSL,0.7172932,tech_support,0.1621
+59.25,Month-to-month,DSL,0.47730833,online_security,0.089
+90.7,Month-to-month,Fiber optic,0.46890646,online_security,0.0967
+30.25,Month-to-month,DSL,0.49589562,tech_support,0.1178
+86.45,Month-to-month,Fiber optic,0.4206103,online_security,0.0894
+70.05,Month-to-month,Fiber optic,0.83473223,tech_support,0.1517
+81.5,Month-to-month,Fiber optic,0.701075,online_security,0.0916
+74.9,Month-to-month,Fiber optic,0.61672544,online_security,0.0765
+74.45,Month-to-month,Fiber optic,0.76991725,online_security,0.0943
+85.65,Month-to-month,Fiber optic,0.7150895,online_security,0.097
+106.35,Month-to-month,Fiber optic,0.5517349,online_security,0.1108
+86.05,Month-to-month,Fiber optic,0.5433063,tech_support,0.0606
+45.0,Month-to-month,DSL,0.52868825,tech_support,0.0847
+90.75,Month-to-month,Fiber optic,0.7916909,online_security,0.0843
+99.65,Month-to-month,Fiber optic,0.62497276,tech_support,0.0839
+91.45,Month-to-month,Fiber optic,0.8384349,online_security,0.1091
+100.4,Month-to-month,Fiber optic,0.75852233,online_security,0.033
+69.95,Month-to-month,Fiber optic,0.47924912,online_security,0.0582
+101.3,Month-to-month,Fiber optic,0.54222304,online_backup,0.0891
+105.3,Month-to-month,Fiber optic,0.6823466,online_security,0.0681
+100.6,Month-to-month,Fiber optic,0.40607554,online_security,0.108
+75.15,Month-to-month,Fiber optic,0.629321,online_security,0.0722
+70.1,Month-to-month,Fiber optic,0.72452796,tech_support,0.1836
+100.55,Month-to-month,Fiber optic,0.42404562,tech_support,0.0746
+80.55,Month-to-month,Fiber optic,0.48433417,tech_support,0.0484
+83.4,Month-to-month,Fiber optic,0.5169367,streaming_movies,0.0081
+84.35,Month-to-month,Fiber optic,0.40111953,tech_support,0.037
+55.55,Month-to-month,DSL,0.5234808,tech_support,0.1833
+96.35,Month-to-month,Fiber optic,0.43334624,online_security,0.0808
+44.0,Month-to-month,DSL,0.5058246,tech_support,0.1512
+53.95,Month-to-month,DSL,0.52898407,tech_support,0.202
+24.5,Month-to-month,DSL,0.4676553,tech_support,0.0829
+55.3,Month-to-month,DSL,0.6600423,tech_support,0.1643
+70.15,Month-to-month,Fiber optic,0.53182286,online_security,0.0784
+44.4,Month-to-month,DSL,0.45035467,online_security,0.0505
+88.95,Month-to-month,Fiber optic,0.40565908,online_security,0.088
+80.1,Month-to-month,Fiber optic,0.651491,tech_support,0.0289
+97.1,Month-to-month,Fiber optic,0.51475394,online_backup,0.0643
+50.15,Month-to-month,DSL,0.5154303,tech_support,0.1522
+98.7,Month-to-month,Fiber optic,0.4453432,online_security,0.1085
+25.1,Month-to-month,DSL,0.5227506,tech_support,0.0887
+94.2,Month-to-month,Fiber optic,0.5442964,online_security,0.0224
+99.0,Month-to-month,Fiber optic,0.4150992,online_security,0.0963
+50.15,Month-to-month,DSL,0.6765794,tech_support,0.1569
+101.4,Month-to-month,Fiber optic,0.53054637,online_security,0.0992
+44.6,Month-to-month,DSL,0.43668342,tech_support,0.1554
+84.6,Month-to-month,Fiber optic,0.60620505,online_security,0.0928
+85.75,Month-to-month,Fiber optic,0.43840823,online_security,0.1057
+79.95,Month-to-month,Fiber optic,0.5689215,online_security,0.0793
+74.1,Month-to-month,Fiber optic,0.5926328,tech_support,0.0298
+93.5,Month-to-month,Fiber optic,0.4603692,online_security,0.0981
+43.35,Month-to-month,DSL,0.45240882,tech_support,0.0979
+69.9,Month-to-month,Fiber optic,0.8281465,tech_support,0.1554
+102.65,Month-to-month,Fiber optic,0.4976073,online_security,0.0919
+99.0,Month-to-month,Fiber optic,0.47976387,online_security,0.0993
+80.3,Month-to-month,Fiber optic,0.6974617,online_security,0.1283
+46.35,Month-to-month,DSL,0.595313,tech_support,0.085
+90.4,Month-to-month,Fiber optic,0.49593702,online_security,0.1107
+19.5,Month-to-month,No internet,0.45009398,tech_support,0.1185
+25.25,Month-to-month,DSL,0.5100034,tech_support,0.155
+74.75,Month-to-month,Fiber optic,0.6407887,online_security,0.0934
+89.2,Month-to-month,Fiber optic,0.48983404,online_security,0.1318
+49.9,Month-to-month,DSL,0.5960243,tech_support,0.1391
+44.45,Month-to-month,DSL,0.41065696,tech_support,0.0737
+100.05,Month-to-month,Fiber optic,0.61311156,online_security,0.1
+68.65,Month-to-month,Fiber optic,0.46209133,online_security,0.0732
+45.8,Month-to-month,DSL,0.57092947,tech_support,0.178
+75.75,Month-to-month,Fiber optic,0.5038401,online_security,0.0978
+24.3,Month-to-month,DSL,0.40074432,tech_support,0.0967
+84.8,Month-to-month,Fiber optic,0.4759475,online_security,0.0918
+74.05,Month-to-month,Fiber optic,0.68452173,online_security,0.0902
+95.4,Month-to-month,Fiber optic,0.5109523,online_security,0.1161
+74.3,Month-to-month,Fiber optic,0.54128546,online_security,0.0844
+76.45,Month-to-month,Fiber optic,0.40453547,online_security,0.0754
+101.75,Month-to-month,Fiber optic,0.44163167,tech_support,0.046
+72.75,Month-to-month,Fiber optic,0.49690095,online_security,0.0882
+94.85,Month-to-month,Fiber optic,0.8620237,online_security,0.0655
+101.4,Month-to-month,Fiber optic,0.4680183,online_security,0.0899
+80.55,Month-to-month,Fiber optic,0.43872187,online_security,0.0948
+106.0,One year,Fiber optic,0.4413963,online_security,0.0624
+55.25,Month-to-month,DSL,0.76714,tech_support,0.1545
+80.0,Month-to-month,Fiber optic,0.480213,online_security,0.1009
+80.25,Month-to-month,Fiber optic,0.44911012,online_security,0.1142
+29.75,Month-to-month,DSL,0.533368,online_security,0.0567
+29.9,Month-to-month,DSL,0.65658003,tech_support,0.08
+39.7,Month-to-month,DSL,0.4482957,tech_support,0.087
+101.8,Month-to-month,Fiber optic,0.6098968,tech_support,0.0783
+93.2,Month-to-month,Fiber optic,0.44425812,tech_support,0.0861
+24.4,Month-to-month,DSL,0.692178,tech_support,0.1462
+70.55,Month-to-month,Fiber optic,0.438633,online_security,0.0586
+91.1,Month-to-month,Fiber optic,0.55256534,online_security,0.0826
+100.85,Month-to-month,Fiber optic,0.8282047,online_security,0.0445
+84.9,Month-to-month,Fiber optic,0.52304536,online_security,0.1208
+50.95,Month-to-month,DSL,0.44174856,tech_support,0.0914
+64.0,Month-to-month,DSL,0.4714528,online_security,0.1042
+94.75,Month-to-month,Fiber optic,0.5109825,online_security,0.1017
+80.0,Month-to-month,Fiber optic,0.6182591,online_security,0.0904
+75.55,Month-to-month,Fiber optic,0.7288508,tech_support,0.1766
+70.25,Month-to-month,Fiber optic,0.82019144,tech_support,0.1541
+75.35,Month-to-month,Fiber optic,0.7144384,online_security,0.0818
+84.05,Month-to-month,Fiber optic,0.8650436,online_security,0.0937
+85.05,Month-to-month,Fiber optic,0.5197872,online_security,0.0805
+19.4,Month-to-month,No internet,0.4504326,tech_support,0.1131
+70.6,Month-to-month,Fiber optic,0.73127943,tech_support,0.2093
+87.8,Month-to-month,Fiber optic,0.40791693,tech_support,0.079
+109.55,Month-to-month,Fiber optic,0.44790104,tech_support,0.0246
+94.3,Month-to-month,Fiber optic,0.6967381,tech_support,0.0719
+71.3,Month-to-month,Fiber optic,0.5786644,online_security,0.0794
+98.8,Month-to-month,Fiber optic,0.45357296,online_security,0.0293
+44.95,Month-to-month,DSL,0.5163541,tech_support,0.1717
+19.5,Month-to-month,No internet,0.44978204,tech_support,0.1131
+83.85,Month-to-month,Fiber optic,0.40562293,tech_support,0.0804
+45.9,Month-to-month,DSL,0.50760233,online_security,0.0698
+91.5,Month-to-month,Fiber optic,0.6081021,online_security,0.0919
+74.15,Month-to-month,Fiber optic,0.5600503,online_security,0.0879
+50.7,Month-to-month,DSL,0.42641178,online_security,0.1088
+83.45,Month-to-month,Fiber optic,0.42416537,tech_support,0.0421
+46.6,Month-to-month,DSL,0.49377534,tech_support,0.0984
+69.3,Month-to-month,Fiber optic,0.6611814,online_security,0.0857
+24.95,Month-to-month,DSL,0.46791866,online_security,0.0688
+84.75,Month-to-month,Fiber optic,0.4709777,tech_support,0.0399
+44.9,Month-to-month,DSL,0.5163541,tech_support,0.1717
+75.25,Month-to-month,Fiber optic,0.69498605,online_security,0.0843
+84.85,Month-to-month,Fiber optic,0.5378636,online_security,0.1188
+74.2,Month-to-month,Fiber optic,0.66813135,online_security,0.0886
+79.15,Month-to-month,Fiber optic,0.867881,tech_support,0.1155
+95.7,Month-to-month,Fiber optic,0.5582134,online_security,0.1108
+71.05,Month-to-month,Fiber optic,0.5969278,online_security,0.0738
+99.15,Month-to-month,Fiber optic,0.4961086,online_security,0.024
+79.5,Month-to-month,Fiber optic,0.5736027,online_security,0.0897
+20.35,Month-to-month,No internet,0.4048652,tech_support,0.1079
+81.2,Month-to-month,Fiber optic,0.45345974,online_security,0.1146
+80.5,Month-to-month,Fiber optic,0.7026586,online_security,0.1062
+75.0,Month-to-month,Fiber optic,0.41522032,tech_support,0.0441
+46.3,Month-to-month,DSL,0.68648547,tech_support,0.1494
+73.7,Month-to-month,Fiber optic,0.51677305,online_security,0.0949
+71.25,Month-to-month,Fiber optic,0.84196746,tech_support,0.1423
+104.1,Month-to-month,Fiber optic,0.5737217,online_security,0.0989
+69.7,Month-to-month,Fiber optic,0.5828635,online_security,0.0753
+88.4,Month-to-month,Fiber optic,0.6260077,online_security,0.099
+69.15,Month-to-month,DSL,0.4429817,online_security,0.1163
+98.85,Month-to-month,Fiber optic,0.6007379,online_security,0.1006
+50.75,Month-to-month,DSL,0.47779378,tech_support,0.1646
+78.5,Month-to-month,Fiber optic,0.60641176,online_security,0.0798
+99.65,Month-to-month,Fiber optic,0.44093043,tech_support,0.0746
+69.8,Month-to-month,Fiber optic,0.64412785,online_security,0.0932
+84.05,Month-to-month,Fiber optic,0.83293694,online_security,0.1002
+71.65,Month-to-month,Fiber optic,0.6334554,online_security,0.0904
+20.05,Month-to-month,No internet,0.42319587,tech_support,0.1102
+73.6,Month-to-month,Fiber optic,0.56374145,online_security,0.0797
+49.0,Month-to-month,DSL,0.44454646,online_security,0.079
+50.4,Month-to-month,DSL,0.42359588,online_security,0.1154
+84.05,Month-to-month,Fiber optic,0.7157384,online_security,0.0949
+105.2,Month-to-month,Fiber optic,0.49207735,online_security,0.1243
+69.1,Month-to-month,Fiber optic,0.582345,online_security,0.0778
+81.45,Month-to-month,Fiber optic,0.6024091,online_security,0.0913
+100.3,Month-to-month,Fiber optic,0.56902575,online_security,0.086
+20.0,Month-to-month,No internet,0.42319587,tech_support,0.1102
+79.85,Month-to-month,Fiber optic,0.5437535,online_security,0.1178
+73.55,Month-to-month,Fiber optic,0.4979964,online_security,0.0719
+44.55,Month-to-month,DSL,0.49603125,tech_support,0.1503
+94.05,Month-to-month,Fiber optic,0.7590187,online_security,0.0636
+55.3,Month-to-month,DSL,0.4617878,online_security,0.0967
+100.5,Month-to-month,Fiber optic,0.56421083,tech_support,0.0882
+95.0,Month-to-month,Fiber optic,0.43804988,tech_support,0.0738
+102.55,Month-to-month,Fiber optic,0.7037999,tech_support,0.0708
+103.1,Month-to-month,Fiber optic,0.5435863,online_backup,0.0613
+100.65,Month-to-month,Fiber optic,0.73618686,tech_support,0.0679
+79.8,Month-to-month,Fiber optic,0.60067064,tech_support,0.0271
+88.85,Month-to-month,Fiber optic,0.5572464,online_security,0.0862
+74.95,Month-to-month,Fiber optic,0.7673832,online_security,0.1013
+29.9,Month-to-month,DSL,0.44074425,tech_support,0.1381
+69.95,Month-to-month,Fiber optic,0.48127446,online_security,0.0942
+94.65,Month-to-month,Fiber optic,0.52156246,online_security,0.099
+95.95,Month-to-month,Fiber optic,0.49420035,tech_support,0.0759
+44.0,Month-to-month,DSL,0.6300234,tech_support,0.1525
+94.8,Month-to-month,Fiber optic,0.69354886,tech_support,0.0689
+45.9,Month-to-month,DSL,0.4251811,tech_support,0.129
+57.55,Month-to-month,DSL,0.4430612,online_security,0.083
+69.95,Month-to-month,Fiber optic,0.7531144,tech_support,0.1882
+90.7,Month-to-month,Fiber optic,0.6460783,online_security,0.1155
+85.2,Month-to-month,Fiber optic,0.72587514,online_security,0.1008
+92.9,Month-to-month,Fiber optic,0.58622766,tech_support,0.0762
+99.75,Month-to-month,Fiber optic,0.6828089,online_security,0.0916
+54.35,Month-to-month,DSL,0.43096846,online_security,0.083
+45.35,Month-to-month,DSL,0.48187727,tech_support,0.1599
+94.1,Month-to-month,Fiber optic,0.86497366,online_security,0.0488
+51.35,Month-to-month,DSL,0.43238482,online_security,0.0814
+98.9,Month-to-month,Fiber optic,0.5407541,online_security,0.1299
+50.15,Month-to-month,DSL,0.43757844,tech_support,0.1238
+38.9,Month-to-month,DSL,0.4461395,tech_support,0.048
+79.55,Month-to-month,Fiber optic,0.6661934,online_security,0.0851
+95.8,Month-to-month,Fiber optic,0.69577134,tech_support,0.0687
+78.15,Month-to-month,Fiber optic,0.48249823,tech_support,0.0315
+20.25,Month-to-month,No internet,0.4048652,tech_support,0.1079
+74.0,Month-to-month,Fiber optic,0.4977065,online_security,0.0875
+82.3,Month-to-month,Fiber optic,0.44626224,online_backup,0.0189
+94.95,Month-to-month,Fiber optic,0.69286853,tech_support,0.069
+98.6,Month-to-month,Fiber optic,0.45003402,online_security,0.1222
+103.65,Month-to-month,Fiber optic,0.40974084,tech_support,0.0937
+80.5,Month-to-month,Fiber optic,0.5113896,online_security,0.1163
+103.85,Month-to-month,Fiber optic,0.45498976,online_backup,0.0591
+89.0,Month-to-month,Fiber optic,0.750873,online_security,0.088
+55.0,Month-to-month,DSL,0.49872154,tech_support,0.1947
+19.75,Month-to-month,No internet,0.46942943,tech_support,0.1204
+49.95,Month-to-month,DSL,0.4804201,tech_support,0.0945
+87.95,Month-to-month,Fiber optic,0.7090122,online_security,0.083
+86.55,Month-to-month,Fiber optic,0.75520515,online_security,0.0863
+73.3,Month-to-month,Fiber optic,0.5169269,online_security,0.0806
+101.35,Month-to-month,Fiber optic,0.5071132,online_security,0.1252
+84.75,Month-to-month,Fiber optic,0.6153914,online_security,0.1021
+85.55,Month-to-month,Fiber optic,0.7036931,online_security,0.0943
+75.1,Month-to-month,Fiber optic,0.6398543,online_security,0.0945
+70.3,Month-to-month,Fiber optic,0.5786152,online_security,0.0926
+88.75,Month-to-month,Fiber optic,0.6022754,online_security,0.1187
+104.45,Month-to-month,Fiber optic,0.5394482,online_security,0.1082
+70.2,Month-to-month,Fiber optic,0.6310058,online_security,0.0869
+90.95,Month-to-month,Fiber optic,0.41241285,online_security,0.0941
+88.05,Month-to-month,Fiber optic,0.615538,tech_support,0.0437
+50.6,Month-to-month,DSL,0.5516409,tech_support,0.1135
+80.35,Month-to-month,Fiber optic,0.6136243,online_security,0.0971
+70.15,Month-to-month,Fiber optic,0.6454489,online_security,0.0895
+69.9,Month-to-month,Fiber optic,0.52974916,online_security,0.0709
+51.1,Month-to-month,DSL,0.4356948,online_security,0.0781
+84.95,Month-to-month,Fiber optic,0.55857927,online_security,0.0916
+45.4,Month-to-month,DSL,0.41482607,online_security,0.0423
+98.7,Month-to-month,Fiber optic,0.6433538,tech_support,0.0838
+20.15,Month-to-month,No internet,0.45440003,tech_support,0.1103
+80.0,Month-to-month,Fiber optic,0.4185654,tech_support,0.0636
+48.75,Month-to-month,DSL,0.4951771,online_security,0.0823
+89.55,Month-to-month,Fiber optic,0.41061988,online_security,0.1012
+94.65,Month-to-month,Fiber optic,0.5049558,tech_support,0.0812
+69.8,Month-to-month,Fiber optic,0.46163663,online_security,0.0731
+75.65,Month-to-month,Fiber optic,0.741758,online_security,0.1028
+80.5,Month-to-month,Fiber optic,0.44138768,online_security,0.0986
+44.75,Month-to-month,DSL,0.43883705,tech_support,0.1508
+93.9,Month-to-month,Fiber optic,0.48182008,online_security,0.0923
+94.2,Month-to-month,Fiber optic,0.4556636,online_security,0.0546
+98.1,Month-to-month,Fiber optic,0.65849006,tech_support,0.0835
+54.2,Month-to-month,DSL,0.56119925,online_security,0.0835
+70.35,Month-to-month,Fiber optic,0.80733883,tech_support,0.166
+84.3,Month-to-month,Fiber optic,0.5423672,online_security,0.1213
+80.6,Month-to-month,Fiber optic,0.4655364,online_security,0.0968
+83.2,Month-to-month,Fiber optic,0.5227649,online_security,0.0829
+75.3,Month-to-month,Fiber optic,0.40006065,tech_support,0.0289
+79.3,Month-to-month,Fiber optic,0.40347144,tech_support,0.074
+44.15,Month-to-month,DSL,0.45017797,tech_support,0.1445
+106.15,Month-to-month,Fiber optic,0.46191788,online_security,0.1146
+81.15,Month-to-month,Fiber optic,0.5233651,online_security,0.1192
+103.65,Month-to-month,Fiber optic,0.40753186,online_security,0.0689
+94.75,Month-to-month,Fiber optic,0.77060205,tech_support,0.0636
+74.05,Month-to-month,Fiber optic,0.53418636,online_security,0.0681
+93.6,Month-to-month,Fiber optic,0.68985945,online_security,0.0904
+24.4,Month-to-month,DSL,0.45655975,tech_support,0.1493
+70.7,Month-to-month,Fiber optic,0.7530405,tech_support,0.1968
+70.3,Month-to-month,Fiber optic,0.6449971,online_security,0.0931
+94.1,Month-to-month,Fiber optic,0.6788295,online_security,0.0884
+100.7,Month-to-month,Fiber optic,0.42858717,tech_support,0.0456
+45.85,Month-to-month,DSL,0.4397791,tech_support,0.087
+104.35,Month-to-month,Fiber optic,0.7414503,online_security,0.0641
+61.15,Month-to-month,DSL,0.40130493,tech_support,0.115
