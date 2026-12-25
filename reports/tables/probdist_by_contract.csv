@@ -1,0 +1,4 @@
+contract,customers,mean_prob,median_prob,pct_above_0_5,bimodality_coef
+Month-to-month,3875,0.428,0.411,38.6,0.5193
+One year,1473,0.11,0.071,0.2,0.6671
+Two year,1695,0.03,0.015,0.0,0.7411
