@@ -1,0 +1,7 @@
+service,gap_frequency,avg_gap_per_customer
+tech_support,682,0.94
+online_security,658,0.91
+streaming_movies,443,0.61
+online_backup,407,0.56
+device_protection,277,0.38
+streaming_tv,238,0.33
