@@ -1,16 +1,16 @@
 # Customer360 - Customer Retention & Churn Analytics
 
 End-to-end churn analytics on the IBM Telco Customer Churn dataset: **Python + pandas, PostgreSQL + SQL, scikit-learn / XGBoost, and a Power BI-ready dashboard package**,
-with a business report, **309 automated tests** and a reproducible pipeline.
+with a business report, **344 automated tests** and a reproducible pipeline.
 
-> **Phase 2 Complete.** Core Phase 1 (10 modules, 100 tests) plus 20 Phase 2 modules all shipped and passing. **309 tests total.** See the [full roadmap](#19-phase-2-roadmap) for details on each module.
+> **Phase 2 Complete.** Core Phase 1 (10 modules, 100 tests) plus 25 Phase 2 modules all shipped and passing. **344 tests total.** See the [full roadmap](#19-phase-2-roadmap) for details on each module.
 
 | | |
 |---|---|
 | **Headline** | 26.5% of 7,043 customers churned; month-to-month + fibre + first-year customers churn at **70.2%** and account for ~1/3 of all churn |
 | **Best model** | XGBoost, hold-out ROC-AUC **0.844** (logistic regression: 0.842 - models are statistically tied) |
 | **SQL** | 22 analysis queries (JOINs, CTEs, window functions, ROLLUP) + 12 data-validation checks on PostgreSQL 16 |
-| **Tests** | 309 pytest tests, all passing (SQL results cross-checked against pandas) |
+| **Tests** | 344 pytest tests, all passing (SQL results cross-checked against pandas) |
 | **Power BI** | Data model, DAX and build guide are included; **the `.pbix` file itself is not** (see [section 13](#13-power-bi-dashboard)) |
 
 ![Dashboard preview, page 1](docs/images/dashboard_preview_1_executive_overview.png)
@@ -251,6 +251,11 @@ A real Power BI screenshot will be added when the `.pbix` is built from the guid
 | 28 | Churn seasonality / lifecycle tenure analysis | ✅ Done – `src/churn_seasonality.py`, 7 tests, Q1–Q3 critical (>35%); <20% from month 24 |
 | 29 | Model calibration (reliability diagram + ECE) | ✅ Done – `src/model_calibration.py`, 7 tests, LR best calibrated (ECE=0.024); Platt scaling shown |
 | 30 | Competitor switching heuristic | ✅ Done – `src/competitor_switching.py`, 6 tests, 60.6% switchers; 27.9% price-sensitive; 11.3% dissatisfied |
+| 31 | Churn probability distribution & bimodality | ✅ Done – `src/probability_distribution.py`, 7 tests, BC=0.673 (bimodal); 28.7% grey zone; 95% CI on mean |
+| 32 | Per-customer retention ROI calculator | ✅ Done – `src/retention_roi.py`, 7 tests, 3 tiers; email outreach 196% avg ROI; $50K expected net value |
+| 33 | Service upgrade recommendation engine | ✅ Done – `src/service_upgrade.py`, 7 tests, Δp simulation per add-on; tech support +0.032 avg Δp |
+| 34 | Customer similarity matching (cosine k-NN) | ✅ Done – `src/customer_similarity.py`, 7 tests, top-5 retained peers per at-risk customer; gap analysis |
+| 35 | What-if churn probability simulator | ✅ Done – `src/whatif_simulator.py`, 7 tests, 5 scenarios; 2-yr contract Δp=0.243 (96.9% responsive) |
 
 ### Phase 2, item 1 — K-Means segmentation results (k=5, silhouette 0.34)
 
