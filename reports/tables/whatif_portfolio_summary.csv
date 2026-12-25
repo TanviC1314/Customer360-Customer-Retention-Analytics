@@ -1,0 +1,6 @@
+scenario,eligible_customers,mean_delta_p,median_delta_p,responsive_pct,max_delta_p
+Contract → Two year,2220,0.2432,0.2239,96.9,0.6406
+Contract → One year,2220,0.1806,0.1549,89.8,0.5156
+Switch to autopay,1294,0.0571,0.0528,52.5,0.1631
+Add Tech Support,3440,0.0319,0.0177,27.4,0.2093
+Add Online Security,3450,0.0317,0.0171,28.6,0.1397
